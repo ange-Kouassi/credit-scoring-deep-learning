@@ -22,3 +22,8 @@ models/*.pkl
 # Python
 __pycache__/
 *.pyc
+
+.venv/
+node_modules/
+web/dist/
+__pycache__/
